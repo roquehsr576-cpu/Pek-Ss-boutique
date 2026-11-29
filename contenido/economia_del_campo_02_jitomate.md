@@ -66,3 +66,18 @@ El precio de cualquier alimento lo mueven **clima, insumos, temporada y comercio
 > Con el café pasa lo mismo: nuestro mejor arábica se va a donde le pagan más… y casi nunca lo decide el que siembra.
 > Sin campo no hay comida.
 > ¿Qué alimento has notado que subió más en tu casa?
+
+---
+## Guion v3 (≈ 80 s, para pasar del minuto: requisito de anuncios in-stream)
+> Hoy en la plaza de Oaxaca… no llegó el jitomate. ¿Por qué?
+> Nos contaron que los revendedores fueron directo a los invernaderos y se lo llevaron a otros estados, donde la caja se paga entre 1,400 y 1,700 pesos.
+> Así funciona el mercado: el producto se va a donde le pagan más. Y si sale de aquí, aquí llega menos… y el precio sube.
+> ¿A ti en cuánto te salió el kilo esta semana?
+> Pero, ¿por qué está tan caro en todos lados? Primero, el clima: Sinaloa, el estado que más jitomate manda en esta temporada, tuvo heladas, lluvias y sequía.
+> Segundo, se sembró menos: hasta 30 % menos superficie. En parte, porque desde 2025 Estados Unidos le cobra un arancel de 17 % al jitomate mexicano.
+> Y tercero, los insumos: semilla, fertilizante, diésel y mano de obra, que el productor paga antes de cosechar un solo jitomate.
+> Y aquí está lo que casi nadie dice: que el jitomate esté caro no significa que el productor esté ganando más. El que perdió su cosecha por la helada no tiene nada que vender. Y el precio lo mueven el clima, el comercio con otros países y los intermediarios… no el que siembra.
+> El campo está en una situación complicada. Y nos pega a todos: a tu casa, a la fonda, a la taquería.
+> Con el café pasa lo mismo: nuestro mejor arábica se va a donde le pagan más.
+> Por eso, cuando puedas, cómprale directo al que produce. Sin campo no hay comida.
+> ¿Qué alimento has notado que subió más en tu casa?
