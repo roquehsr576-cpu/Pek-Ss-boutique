@@ -42,15 +42,33 @@ Producción de México en miles de sacos de 60 kg y lugar en el mundo:
 | Colima | ≈ 3,600 | Directorio de Café |
 | Estado de México | ≈ 500 | Directorio de Café |
 | Tabasco | ≈ 430 | Directorio de Café |
-| Hidalgo, San Luis Potosí, Jalisco, Querétaro, Morelos | También producen; sin cifra 2024 verificada | SIAP 2019; Revista Central |
-| **Michoacán** | **Se sumó en 2025** (por verificar) | Directorio de Café |
+| San Luis Potosí | ≈ 9,900 (2025, 8º lugar) | SIAP, vía Plano Informativo |
+| Jalisco | ≈ 4,900 (2023, 0.47 %) | SADER Jalisco, vía Líder Empresarial |
+| Hidalgo | Sin cifra 2024; 6º lugar nacional (2023) | UAEH (cita a Pasquel 2023) |
+| Querétaro, Morelos | Muy poca producción (≈ 199 y 28 ha cosechadas en 2021) | SIAP, Escenario mensual dic 2021 |
+| Michoacán | **No confirmado como nuevo productor.** En 2025 hubo un programa federal para acopiar café en Michoacán y hacer soluble. No se usa en el video. | Gobierno de México (Cosechando Soberanía) |
 
 - Total nacional 2024: más de 1 millón de toneladas de café cereza (SIAP, vía Rotativo).
 - "Café Nayarit" tiene denominación de origen desde el 3 de marzo de 2026 (Directorio de Café; por verificar en el DOF).
-- Nota: la página de datos abiertos del SIAP no respondió desde este entorno; las cifras por estado son de notas que citan al SIAP.
+- Nota: la página del SIAP (nube.siap.gob.mx) da error 502 desde fuera de México; se intentó dos veces. Las cifras por estado son de notas que citan al SIAP.
+- Dato extra: el 19 de diciembre de 2025 se publicó en el DOF una ley para normar y fomentar la producción y comercialización del café (Cámara de Diputados).
 
 ## 4. Lo que pasa hoy con los productores de Chiapas (al 29 nov 2026)
 - El 27–28 de noviembre hubo una mesa en Tapachula entre productores, la empresa compradora y SADER. **Terminó sin acuerdo de precio.** La siguiente reunión es el **miércoles 2 de diciembre**, y cada parte llevará su propuesta. Fuentes: El Orbe; Diario de Chiapas.
 - La presidenta dijo que la empresa debe pagar un precio justo y **comprar directamente a los productores**. Fuentes: La Jornada, 25 y 28 nov.
 - La empresa dice que pagará por encima de los precios internacionales, **sin dar una cifra**. Fuente: Radio Sonora.
 - Mientras tanto, se abrió un chat para que la gente compre café de Chiapas **directo a 400 pesos el kilo**. Fuente: Infobae, 28 nov.
+
+
+## 5. Guion para la voz de El Faraón (≈ 60 s; cotización: ≈ 1,029 créditos de ElevenLabs)
+> En 1975, México era el cuarto país que más café producía en el mundo. Hoy… es el décimo.
+> En 1989 se rompió el acuerdo internacional que cuidaba el precio del café… y desapareció el instituto que apoyaba al productor. El precio se cayó, y regresaron los coyotes.
+> Aun así, en 1999 México llegó a su récord: 6.2 millones de sacos. Desde entonces… nunca más ha pasado de 5 millones.
+> Luego llegó la roya: entre 2012 y 2015, la producción se cayó a la mitad.
+> ¿Sabías que México fue el cuarto productor de café del mundo?
+> Y mientras producimos menos, compramos más: antes casi no importábamos café… hoy compramos afuera unos 2.5 millones de sacos al año.
+> Hoy el café se cultiva en unos 14 estados, de Chiapas a Nayarit. Y en Chiapas, la mesa entre productores, gobierno y la empresa compradora terminó sin acuerdo. La negociación sigue.
+> Mientras tanto, mucha gente ya empezó a comprarle directo al que lo cultiva. Porque sin campo no hay comida.
+> ¿Qué crees que necesita el campo mexicano para volver a crecer?
+
+**Pantalla:** carrera de barras de 1960 a 2026 (top 12, con México resaltado) que se detiene en 1975 (4º), 1989, 1999 (récord) y 2015 (roya). Después, una barra de importaciones que crece; una tarjeta de estados (Chiapas 37 %, Veracruz 24 %, Puebla 21 %, Oaxaca 8.5 %, Guerrero, Nayarit, San Luis Potosí, Hidalgo, Jalisco, Colima…); una tarjeta de la noticia (sin nombre de la empresa); y el cierre.
