@@ -17,10 +17,22 @@ def load(path, extra=1.12):
     im = Image.open(path).convert("RGB")
     sc = max(W / im.width, H / im.height) * extra
     return im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+def load_any(path):
+    """Portrait photos fill the frame; wide ones go in a band over a blurred copy of themselves."""
+    im = Image.open(path).convert("RGB")
+    if im.width / im.height < 1.0: return load(path)
+    bg = im.resize((int(im.width * (H * 1.12) / im.height), int(H * 1.12)), Image.LANCZOS)
+    bg = bg.crop(((bg.width - int(W * 1.12)) // 2, 0, (bg.width + int(W * 1.12)) // 2, bg.height)).filter(ImageFilter.GaussianBlur(22))
+    bg = Image.blend(bg, Image.new("RGB", bg.size, (12, 7, 4)), 0.35)
+    fw = int(W * 1.12 * 1.35); fg = im.resize((fw, int(im.height * fw / im.width)), Image.LANCZOS)
+    fg = fg.crop(((fw - int(W * 1.12)) // 2, 0, (fw + int(W * 1.12)) // 2, fg.height))
+    bg.paste(fg, (0, (bg.height - fg.height) // 2))
+    return bg
 IA = {k: load(f"{E}/ia/{k}.png") for k in "puerto robusta frasco fabrica tazas costales moliendo mercado".split()}
-RE = {k: load(f"{PH}/{k}.png") for k in "cafetal sierra rojas grano ladera pinos".split()}
+NEW = sys.argv[5] if len(sys.argv) > 5 else f"{E}/../fotos_nuevas"
+RE = {k: load_any(f"{NEW}/{k}.png") for k in "carretera pueblo cafetal_nuevo surcos_pinos plantita cafetal_senor sendero secado_malla".split()}
 IMG = {**IA, **RE}
-BLUR = {k: Image.blend(IMG[k].filter(ImageFilter.GaussianBlur(16)), Image.new("RGB", IMG[k].size, (12, 7, 4)), 0.62) for k in ("cafetal", "grano", "sierra")}
+BLUR = {k: Image.blend(IMG[k].filter(ImageFilter.GaussianBlur(16)), Image.new("RGB", IMG[k].size, (12, 7, 4)), 0.62) for k in ("pueblo", "cafetal_senor")}
 
 def kb(img, u, z1=1.08, px=0, py=0):
     z = 1 + (z1 - 1) * ease(u)
@@ -43,7 +55,7 @@ def grade(im, n, shade=True):
 
 # ---------- charts / map ----------
 def bars_hook(t, n):
-    im = grade(kb(BLUR["cafetal"], t / 7.5, 1.05), n, False)
+    im = grade(kb(BLUR["pueblo"], t / 7.5, 1.05), n, False)
     d = ImageDraw.Draw(im)
     for i, (lab, v, col, t0) in enumerate((("PRODUCE", 4.1, GOLD, 0.0), ("IMPORTA", 2.5, RED, 4.4))):
         k = ease((t - t0) / 0.8); y = 760 + i * 240
@@ -82,7 +94,7 @@ def split_bar(im, t, cy=900):
     im.alpha_composite(lay)
 
 def line_grano(t, n):
-    im = grade(kb(BLUR["grano"], t / 10, 1.04), n, False); d = ImageDraw.Draw(im)
+    im = grade(kb(BLUR["cafetal_senor"], t / 10, 1.04), n, False); d = ImageDraw.Draw(im)
     d.text((W / 2, 300), "CAFÉ DE GRANO QUE SE TOMA", font=MID, fill=CREAM, anchor="mm")
     d.text((W / 2, 380), "EN MÉXICO", font=MID, fill=GOLD, anchor="mm")
     d.text((W / 2, 445), "miles de sacos de 60 kg · tostado y molido", font=SRC, fill=SOFT, anchor="mm")
@@ -155,14 +167,15 @@ def sticker(im, text, k, y=380, font=None):
 
 # ---------- timeline ----------
 # (t0, t1, kind, arg, move)
-SHOTS = [(0.0, 7.5, "hook", None, None), (7.5, 10.15, "img", "puerto", (1.08, 1, 0)), (10.15, 14.5, "img", "cafetal", (1.07, 0, -1)),
-         (14.5, 17.4, "img", "sierra", (1.08, 1, 0)), (17.4, 20.7, "img", "robusta", (1.10, -1, 0)), (20.7, 27.0, "img", "frasco", (1.07, 0, 1)),
-         (27.0, 29.9, "img", "fabrica", (1.10, 0, 0)), (29.9, 31.6, "map", "in", None), (31.6, 35.1, "img", "tazas", (1.08, 1, 0)),
-         (35.1, 42.5, "map", "out", None), (42.5, 46.0, "img", "costales", (1.08, -1, 0)), (46.0, 49.3, "img", "rojas", (1.10, 1, 0)),
-         (49.3, 51.1, "img", "moliendo", (1.08, 0, 0)), (51.1, 61.0, "line", None, None), (61.0, 66.1, "img", "grano", (1.10, -1, 0)),
-         (66.1, 70.5, "img", "mercado", (1.08, 1, 0)), (70.5, 72.8, "img", "cafetal", (1.10, 0, 1)), (72.8, END, "end", "ladera", None)]
-TAGS = [(17.6, 20.6, "ROBUSTA · 560 MIL SACOS"), (27.1, 29.8, "EL SOLUBLE SE HACE CON ROBUSTA"), (42.6, 45.9, "1.7 M DE SACOS DE GRANO SE VAN"),
-        (46.1, 49.2, "EL ARÁBICA DE LA SIERRA"), (49.4, 51.0, "ALGO ESTÁ CAMBIANDO"), (66.3, 70.4, "COMPRA DIRECTO AL QUE LO CULTIVA"),
+SHOTS = [(0.0, 7.5, "hook", None, None), (7.5, 10.15, "img", "puerto", (1.08, 1, 0)), (10.15, 14.5, "img", "surcos_pinos", (1.07, 0, -1)),
+         (14.5, 17.4, "img", "pueblo", (1.10, 1, 0)), (17.4, 20.7, "img", "robusta", (1.10, -1, 0)), (20.7, 24.0, "img", "frasco", (1.07, 0, 1)),
+         (24.0, 27.0, "img", "tazas", (1.10, -1, 0)), (27.0, 29.9, "img", "fabrica", (1.10, 0, 0)), (29.9, 31.6, "map", "in", None),
+         (31.6, 35.1, "img", "moliendo", (1.08, 1, 0)), (35.1, 39.4, "map", "out", None), (39.4, 42.5, "img", "carretera", (1.12, 0, 0)),
+         (42.5, 46.0, "img", "costales", (1.08, -1, 0)), (46.0, 49.3, "img", "secado_malla", (1.10, 1, 0)), (49.3, 51.1, "img", "plantita", (1.10, 0, -1)),
+         (51.1, 61.0, "line", None, None), (61.0, 63.6, "img", "cafetal_nuevo", (1.10, -1, 0)), (63.6, 66.1, "img", "cafetal_senor", (1.08, 1, 0)),
+         (66.1, 70.5, "img", "mercado", (1.08, 1, 0)), (70.5, 72.8, "img", "sendero", (1.10, 0, 1)), (72.8, END, "end", "surcos_pinos", None)]
+TAGS = [(17.6, 20.6, "ROBUSTA · 560 MIL SACOS"), (27.1, 29.8, "EL SOLUBLE SE HACE CON ROBUSTA"), (39.5, 42.4, "SE VA AL EXTRANJERO"), (42.6, 45.9, "1.7 M DE SACOS DE GRANO SE VAN"),
+        (46.1, 49.2, "EL ARÁBICA DE LA SIERRA"), (49.4, 51.0, "ALGO ESTÁ CAMBIANDO"), (61.1, 66.0, "MÁS DEMANDA PARA EL ARÁBICA MEXICANO"), (66.3, 70.4, "COMPRA DIRECTO AL QUE LO CULTIVA"),
         (70.6, 72.7, "SIN CAMPO NO HAY COMIDA")]
 IA_KEYS = set(IA)
 
@@ -204,14 +217,15 @@ def frame(t, n):
         d.text((W / 2, 420), "COMPRA CAFÉ", font=HOOK, fill=GOLD, anchor="mm", stroke_width=6, stroke_fill=(20, 10, 4))
         d.text((W / 2, 530), "si lo produce?", font=HOOK2, fill=CREAM, anchor="mm", stroke_width=5, stroke_fill=(20, 10, 4))
     elif kind == "img":
-        z, px, py = mv; im = grade(kb(IMG[arg], u, z, px, py), n)
+        z, px, py = mv
+        if int((t - a) / 1.8) % 2 == 1: z, px = z * 1.14, (-px if px else 1)
+        im = grade(kb(IMG[arg], u, z, px, py), n)
         if i > 0 and SHOTS[i - 1][2] == "img" and t - a < 0.3:
             pa, pb, _, parg, pmv = SHOTS[i - 1]
             prev = grade(kb(IMG[parg], (t - pa) / (pb - pa), *pmv), n); im = Image.blend(prev, im, ease((t - a) / 0.3))
-        if arg == "cafetal" and a < 12: donut(im, t - 12.1, 0, 86, "ARÁBICA", "lo que cultivamos")
+        if arg == "surcos_pinos" and a < 12: donut(im, t - 12.1, 0, 86, "ARÁBICA", "lo que cultivamos")
         if arg == "frasco": split_bar(im, t - 22.5)
-        if arg == "tazas":
-            k = ease((t - 31.7) / 0.4); sticker(im, "¿DE FRASCO O DE GRANO?", k, 420)
+        pass
     elif kind == "map": im = map_frame(t - a, arg)
     elif kind == "line": im = line_grano(t - a, n)
     else:
@@ -222,6 +236,8 @@ def frame(t, n):
         k2 = int(255 * ease((t - a - 1.4) / 0.6)); d.line([(W / 2 - 160, 1100), (W / 2 + 160, 1100)], fill=GOLD + (k2,), width=3)
         d.text((W / 2, 1170), "Sin campo no hay comida.", font=Q, fill=GOLD + (k2,), anchor="mm")
         d.text((W / 2, 1880), "Datos: USDA FAS, base PSD (2026)", font=SRC, fill=SOFT + (k2,), anchor="mm")
+    if kind == "img" and arg == "moliendo":
+        sticker(im, "¿DE FRASCO O DE GRANO?", ease((t - 31.7) / 0.4), 420)
     for a2, b2, text in TAGS:
         if a2 <= t < b2:
             k = ease((t - a2) / 0.3) * (1 - ease((t - (b2 - 0.25)) / 0.25)); sticker(im, text, k, 380, STK if len(text) < 24 else F("Anton-Regular.ttf", 54))
