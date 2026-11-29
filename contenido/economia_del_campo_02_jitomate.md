@@ -43,3 +43,26 @@ El precio de cualquier alimento lo mueven **clima, insumos, temporada y comercio
 - 📊 "Insumos": íconos animados (semilla, costal de fertilizante, bidón de diésel, plástico, manos).
 - 🤖 kie (solo lo que falte): invernadero de jitomate, cajas de madera con jitomate en una central de abasto, fonda con salsa en molcajete, plantas dañadas por helada.
 - Cierre con tu cafetal: "Con el café pasa lo mismo".
+
+---
+## ACTUALIZACIÓN (29 nov 2026): lo que pasó hoy en la plaza de Oaxaca
+**Testimonio en la plaza, recogido por Roque:** los productores de jitomate **no llegaron**. Los revendedores de otros estados fueron directo a los invernaderos de Oaxaca a cargar, o los mismos productores mandaron su jitomate a otros estados, donde la caja se paga **entre 1,400 y 1,700 pesos**. Por eso hoy en la plaza no hubo jitomate y el precio local se disparó. Las fotos (`contenido/jitomate_fotos/`) muestran la plaza vacía.
+
+**¿Cuadra con los datos?** Sí: en la CDMX el kilo andaba entre **58 y 78 pesos** en la primera quincena de noviembre (≈ 68 pesos según el SNIIM), y en octubre la caja de 10 kg se vendía en **600–650 pesos** en la Central de Abasto (adn40 / Sol de México / Milenio). Una caja de 20–25 kg a ese precio sale en 1,400–1,700 pesos.
+
+**Concepto económico (sencillo):** el producto se va a donde le pagan más. Cuando en otro estado pagan más, el jitomate sale de Oaxaca, aquí llega menos y el precio local sube. Lo mismo pasa con nuestro café: el mejor arábica se va al extranjero.
+
+## Guion v2 (≈ 60 s)
+**Gancho:** "Hoy en la plaza de Oaxaca… no llegó el jitomate."
+
+> Hoy en la plaza de Oaxaca… no llegó el jitomate. ¿Por qué?
+> Nos contaron que los revendedores fueron directo a los invernaderos y se lo llevaron a otros estados, donde la caja se paga entre 1,400 y 1,700 pesos.
+> Así funciona el mercado: el producto se va a donde le pagan más. Y si sale de aquí, aquí llega menos… y el precio sube.
+> ¿A ti en cuánto te salió el kilo esta semana?
+> Pero ¿por qué está tan caro en todos lados? Primero, el clima: Sinaloa, el que más jitomate manda en esta temporada, tuvo heladas, lluvias y sequía.
+> Segundo, se sembró menos: hasta 30 % menos superficie, en parte porque Estados Unidos le cobra un arancel de 17 % al jitomate mexicano.
+> Y tercero, los insumos: semilla, fertilizante, diésel y mano de obra, que el productor paga antes de cosechar.
+> Le pega a tu casa, a la fonda, a la taquería… a todos.
+> Con el café pasa lo mismo: nuestro mejor arábica se va a donde le pagan más… y casi nunca lo decide el que siembra.
+> Sin campo no hay comida.
+> ¿Qué alimento has notado que subió más en tu casa?
