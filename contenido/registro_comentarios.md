@@ -10,3 +10,10 @@
 | nov 2026 | Jitomate | Alex | — | — | "Así ha sido siempre" | Opinión | Ciclo de precios |
 | nov 2026 | Cobro de piso | (seguidor) | — | Varios | Extorsión / cobro de piso | Propuesta | ✅ Hecho: Economía del campo #3 |
 | nov 2026 | Café | (seguidor) | — | Café | Quitar coyotes, vender directo, comprar nacional | Propuesta | Cooperativas y venta directa |
+| nov 2026 | Jitomate | Gabriela | (sin estado) | Jitomate | 40 pesos/kg | Precio | Mapa (pedir estado) |
+| nov 2026 | Jitomate | David | (sin estado) | Jitomate | 45 pesos/kg | Precio | Mapa (pedir estado) |
+| nov 2026 | Jitomate | María | Amozoc, Puebla | Jitomate | 60 pesos/kg | Precio | Mapa de precios |
+| nov 2026 | Jitomate | Maribel | (sin estado) | Jitomate | 53 pesos/kg | Precio | Mapa (pedir estado) |
+| nov 2026 | Jitomate | Rubén | Chilapa, Guerrero | Jitomate | "Tenemos jitomate barato, somos productores" | Productor / oferta | Testimonio o venta directa entre regiones |
+| nov 2026 | Jitomate | Fran | — | Jitomate | "Por fin es lo justo para los campesinos" | Opinión (aclarar: precio alto ≠ ganancia) | Ciclo de precios |
+| nov 2026 | Jitomate | Juan | — | — | "El análisis más acertado que he visto" | Apoyo | — |
