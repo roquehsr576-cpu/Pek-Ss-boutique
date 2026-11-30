@@ -40,14 +40,28 @@ Reglas: sin nombrar empresas, fuentes en pantalla, sin caras sin permiso, pregun
 
 **Pantalla:** ruta animada productor (5 pesos/kg) → molino → tortillería → tú (22–24 pesos) · pastel "34 % maíz / 66 % gas, luz, renta, sueldos" · balanza "+1,000 pesos/t = +70 centavos/kg". Fuente: SADER (sep 2026).
 
-## 5 · México compra maíz afuera (4:45–6:00) — Reflexión
+## 5 · México compra maíz afuera (4:45–6:00) — Reflexión  [v2, con el matiz de los precios internacionales]
 > Y hay otra parte de la historia. México, la tierra del maíz… es uno de los países que más maíz compra en el mundo.
-> En 2025 importamos veinticuatro millones y medio de toneladas. Un récord. Casi todo maíz amarillo de Estados Unidos, para alimentar ganado y para la industria.
-> El maíz blanco, el de la tortilla, todavía lo producimos casi todo aquí. Pero el amarillo… depende de afuera. Y son más de cinco mil millones de dólares al año.
-> Por eso, cuando sube el dólar, no solo sube el maíz importado: sube el alimento del ganado. Y con él… la carne, el huevo, la leche y el pollo.
-> Depender tanto de un solo proveedor es un riesgo. Si algo falla allá, lo sentimos aquí.
+> En 2025 importamos veinticuatro millones y medio de toneladas. Un récord. Casi todo maíz amarillo de Estados Unidos, que no es para tortillas: es para alimentar pollos, gallinas, cerdos y ganado.
+> Y aquí entra el dólar. Ese maíz se paga en dólares. Si el dólar sube y el precio del maíz allá se queda igual, aquí cuesta más pesos.
+> ¿Y por qué te importa? Porque el alimento es entre el sesenta y el setenta por ciento de lo que cuesta producir un huevo o un pollo.
+> ¿Tú has notado si subió el huevo en tu colonia?
+> Ahora mismo hay dos fuerzas jalando: el dólar subió en noviembre… pero el maíz en el mercado internacional está barato por las cosechas grandes en Estados Unidos. Una empuja el precio hacia arriba, la otra hacia abajo.
+> Por eso no es automático. Pero si el dólar se queda caro por mucho tiempo, tarde o temprano se siente en la carne, el huevo, la leche y el pollo.
+> Y eso nos deja una lección: depender tanto de afuera nos hace vulnerables a cosas que no controlamos.
 
-**Pantalla:** mapa EE. UU. → México con flecha de maíz amarillo · contador 24.5 Mt · "> 5 mil millones de dólares" · íconos de carne, huevo, leche y pollo con flecha ↑ cuando sube el dólar. Fuentes: ANAM vía La Jornada; USDA; Secretaría de Economía.
+**Pantalla:**
+- Mapa EE. UU. → México con flecha de maíz amarillo y contador **24.5 Mt (2025)**. Fuente: ANAM vía La Jornada; USDA.
+- Íconos de lo que come ese maíz: pollo, gallina, cerdo, vaca ("no es para tortilla").
+- **Ejemplo animado:** "Misma tonelada, mismo precio en dólares: con el dólar a 18.40 → X pesos; con el dólar a 19.70 → +7 % en pesos". Rotulado como **ejemplo**.
+- Pastel: **alimento = 60–70 % del costo** del huevo y del pollo. Fuente: Unión Nacional de Avicultores (compendio) / BM Editores.
+- **Balanza de dos fuerzas:** ⬆️ dólar (18.4 → 19.7 en noviembre, Banxico/El Financiero) contra ⬇️ maíz en Chicago (≈ 4.40 dólares por bushel, mínimos de 4 meses, GBM/Reuters, 3–5 nov 2026).
+- Íconos de carne, huevo, leche y pollo con la leyenda "si el dólar caro se mantiene…".
+
+**Notas de precisión:**
+- No decir "el huevo YA subió por el dólar": no hay dato que lo demuestre a la fecha. Decir que **puede** subir si el dólar caro se mantiene.
+- El traslado al precio tarda semanas o meses y no es completo; también influyen la gripe aviar, la demanda y los costos de energía.
+- Antes de publicar, revisar el tipo de cambio y el precio del maíz en Chicago del día, y actualizar las cifras de la pantalla.
 
 ## 6 · Oaxaca: donde nace la esperanza (6:00–7:30) — Orgullo
 > [warmly] Pero no todo son malas noticias.
