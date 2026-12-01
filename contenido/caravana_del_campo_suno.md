@@ -29,7 +29,8 @@ cumbia norteña, Mexican regional, accordion lead, bajo sexto, güiro, danceable
 ## Lyrics
 
 ```
-[Intro]
+[Intro: festive instrumental, 15 seconds, brass and accordion build-up, tambora rolls, no vocals]
+[Instrumental]
 (¡Ajúa! ¡Ahí viene la caravana!)
 
 [Verse 1]
@@ -89,3 +90,19 @@ lo que nace de la tierra llega fresco a tu casa.
 - Datos de la segunda estrofa: Chiapas y Oaxaca (café), Veracruz (naranja), Michoacán (aguacate), Guerrero (mango), Zacatecas (frijol), Sinaloa (jitomate); todos son de los principales productores de esos cultivos.
 - "No lleva sellos": los sellos de advertencia de la NOM-051 solo van en alimentos y bebidas preenvasados; los productos frescos del campo no los llevan. No se nombra a ninguna empresa.
 - Para monetizar en Facebook, la canción debe generarse con un plan de pago de Suno (Pro o Premier). Lo creado con el plan gratis no se puede usar comercialmente.
+
+## Intro del videoclip: Flor de Piña (0 a 15 s, mientras suena la intro instrumental)
+
+Datos para no equivocarnos:
+- La Flor de Piña es de Tuxtepec (Cuenca del Papaloapan, Oaxaca) y se presenta en la Guelaguetza.
+- La bailan **solo mujeres**, con huipiles bordados de la región y la **piña al hombro** (no en la cabeza).
+- Los hombres no la bailan. Opciones: que vayan en la caravana (tractor, carretas, gritos y sombrero en alto) o que en un segundo momento entren parejas con un jarabe mixto, como el Jarabe Mixteco.
+
+Tomas:
+1. 0-2 s: cierre a los pies y la falda del huipil girando sobre el camino de tierra. Texto grande arriba: "Este año la caravana la traemos nosotros" (sin tapar caras).
+2. 2-5 s: la piña al hombro y las sonrisas de las bailadoras.
+3. 5-9 s: la cámara retrocede y se ve la fila de bailadoras avanzando por el camino del pueblo.
+4. 9-13 s: la cámara sube (dron) por encima de ellas y descubre detrás la caravana de tractores y camionetas adornadas con nochebuenas y cargadas de cosecha.
+5. 13-15 s: hombres en la caravana levantan el sombrero y lanzan el grito; entra la voz de la canción.
+
+Recomendación: grabar este intro con un grupo de danza real de la región, con su permiso. Un video de IA de esta danza puede salir con trajes o pasos equivocados y la gente de Oaxaca lo nota. No usar videos de la Guelaguetza de otras personas sin permiso.
