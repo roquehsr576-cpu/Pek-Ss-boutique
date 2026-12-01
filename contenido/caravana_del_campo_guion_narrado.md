@@ -11,7 +11,7 @@ Porque nada de eso nace en un supermercado. Nace en la milpa, en el cafetal, en 
 
 ¿Cuándo fue la última vez que le diste las gracias a quien sembró lo que comes?
 
-[serious] Y ahorita, mientras nosotros celebramos, en las montañas de Chiapas, Oaxaca, Veracruz y Puebla se está cortando el café. Es temporada de cosecha. Pero este año, productores de Chiapas denunciaron que les pagan alrededor de cuarenta y tres pesos por kilo... cuando producirlo les cuesta cerca de cuarenta y cinco. Mientras tanto, en la Ciudad de México, un kilo de café soluble llegó a costar, en promedio, quinientos ochenta pesos.
+[serious] Y ahorita, mientras nosotros celebramos, en la sierra se está cortando el café. Y pocos trabajos son tan pesados. Se corta a mano, grano por grano, en laderas donde apenas puedes pararte. Una sola hectárea puede pedir de cuarenta a ciento cincuenta días de trabajo al año. Y aun así, este año en Veracruz los productores reportan que la roya se llevó cerca del cuarenta por ciento de la cosecha... y advierten que, si nada cambia, el café del estado podría desaparecer en cinco años. Trabajas todo el año... y al final, terminas perdiendo.
 
 [warmly] Esto no es una protesta. Es una invitación. Esta temporada, celebremos al campo: comprándole directo al que siembra, en el mercado, en el tianguis, en la cooperativa de tu región. Que la fiesta también llegue a quien la hizo posible.
 
@@ -22,9 +22,10 @@ Si tú armaras la caravana de tu pueblo... ¿qué producto iría al frente?
 
 ## Datos y fuentes
 - Cosecha de café en México: de septiembre a marzo (fuentes de SIAP/SADER y estudios académicos). Diciembre es plena temporada de corte.
-- Chiapas, Oaxaca, Veracruz y Puebla producen ≈ 90 % del café del país (SADER 2022).
-- Productores de Chiapas denunciaron un pago de ≈ 43 pesos por kilo con un costo de ≈ 45 (protestas del 23–27 nov 2026; El Financiero, Expansión, Sin Embargo, La Silla Rota). La reunión del 27 de noviembre terminó sin acuerdo de precio.
-- Café soluble a granel: precio promedio de 580 pesos por kilo en la zona metropolitana del Valle de México, junio de 2026 (INEGI, vía El CEO).
+- Café, trabajo intensivo: de 40 a 150 jornales por hectárea al año, gran parte trabajo familiar no pagado (Evaluación de la broca del café en Oaxaca, gob.mx).
+- Veracruz, cosecha 2026: productores reportan pérdidas de ≈ 40 % por la roya (La Aldea de la Información, 14 sep 2026; Excélsior; XEU).
+- Productores advierten que la cafeticultura veracruzana podría desaparecer en cinco años (Hora Cero y El Demócrata, 25 ago 2026). Es una advertencia de productores, no un dato oficial: el guion lo dice así.
+- No se repiten los datos ya usados (43 vs. 45 pesos; 8 pesos la cereza y 7 el corte).
 - Los sellos de advertencia (NOM-051) solo van en alimentos y bebidas preenvasados; los productos frescos del campo no los llevan.
 - No se nombra a ninguna empresa.
 

@@ -36,3 +36,8 @@ Datos reales con fuente, para alimentar videos nuevos. Marca cada dato cuando lo
 | 12 | Los **"coyotes"** (intermediarios informales) compran a precios más bajos y a veces dan créditos abusivos. | Sólido (informe documentado) | PRODESC, informe sobre cadenas de café en México |
 | 13 | **"Sin maíz no hay país"** es el lema de una campaña de más de 300 organizaciones campesinas, indígenas y de consumidores, nacida en **2007**. | Sólido | La Jornada (2007); Columbia Climate School |
 | 14 | En la pirámide de **Maslow**, la comida está en la **base**: es de las necesidades fisiológicas, lo primero para vivir. | Sólido (teoría conocida) | A. Maslow, 1943 |
+
+## Usados en "La Caravana del Campo" (dic 2026)
+- 40 a 150 jornales por hectárea al año (Evaluación de la broca del café en Oaxaca, gob.mx).
+- Veracruz 2026: ≈ 40 % de pérdidas por roya, según productores (La Aldea de la Información, 14 sep 2026).
+- "La cafeticultura veracruzana podría desaparecer en cinco años", advertencia de productores (Hora Cero, 25 ago 2026).
