@@ -28,3 +28,19 @@
 - **Otras iniciativas suyas en 2026:** violencia contra mujeres (Gaceta, 8 abr), servicio al cliente humano en apps (mayo) y un proyecto para mipymes.
 - **Polémicas en 2026:** un audio donde insulta a comunidades mayas de Chiapas (ella dijo que su trato fue "inaceptable"), un choque con un periodista y su declaración de que en Morena hay corrupción.
 - **Conclusión:** la acción con el café es real y verificable, pero puntual, y no cambia el precio que reciben todos los productores. No basta para un video de "esta es la que sí representa al pueblo". Ángulo recomendado: **"¿Ayuda real o propaganda? Cómo distinguirla"**. Usar el caso del café como ejemplo, sin elogiar ni atacar, y enseñar a revisar: ¿cambia una ley o un precio para todos?, ¿cuánto le llega al productor?, ¿se repite o fue solo una vez?
+
+## 2. "Cuando el jitomate está caro… ¿a quién le vende el productor?" (3 dic 2026)
+**Origen:** un marchante en la central, de madrugada, le dijo a Roque: "Qué bueno que los productores se están recuperando, pero que se acuerden de sus clientes. Ahora todo se lo venden al revendedor que va a cargar al invernadero y a nosotros no nos dejan nada. Cuando el tomate baja, nosotros ahí estamos, y en temporada alta también."
+
+**Dato verificado:** en la Central de Abasto de Iztapalapa (CDMX), la caja de jitomate saladet de 12 kg pasó de 160 a 700 pesos en un año. Fuente: SNIIM, citado por Diario Puntual (2 dic 2026) y Publimetro (1 dic 2026, "roza los 90 pesos por kilo").
+
+**Enfoque:** mostrar los dos lados, sin buscar culpables.
+- El productor viene de temporadas en que tiraba el jitomate o lo malbarataba. Ahora que sube, vende al que paga más y paga todo junto.
+- El marchante le compra todo el año, también cuando nadie quiere el jitomate, y hoy se queda sin producto.
+- Idea de fondo: la relación entre productor y marchante también es un negocio; cuidar al cliente fijo protege al productor cuando el precio vuelva a bajar.
+
+**Pregunta a la mitad (debate):** "Si fueras productor… ¿le venderías al que hoy paga más, o al que te compró cuando nadie quería tu jitomate?"
+**Pregunta de cierre:** "¿Qué vale más en el campo: el precio de hoy o el cliente de siempre?"
+
+**Material:** fotos y videos de `herramientas_video/material_real/mercado_madrugada_2026-12-03/`. Ideal: grabar la voz del marchante (con su permiso, sin cara y sin nombre) o que Roque cuente la plática a cámara.
+**Pendiente:** confirmar cuánto cuesta hoy la caja en la central de Oaxaca y cuánto paga el revendedor en el invernadero.
