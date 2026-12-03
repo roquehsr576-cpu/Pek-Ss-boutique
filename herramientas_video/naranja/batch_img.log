@@ -1,0 +1,22 @@
+n01_huerta_amanecer ok
+Traceback (most recent call last):
+  File "/home/user/Pek-Ss-boutique/herramientas_video/naranja/batch_img.py", line 20, in <module>
+    for k,s in ex.map(one,list(P)): print(k,s,flush=True)
+               ~~~~~~^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/user/Pek-Ss-boutique/herramientas_video/naranja/batch_img.py", line 10, in one
+    tid=t["data"]["taskId"]
+        ~~~~~~~~~^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
