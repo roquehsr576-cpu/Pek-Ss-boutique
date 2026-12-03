@@ -65,3 +65,13 @@
 - Expansión (café a 53 MXN): https://expansion.mx/empresas/2026/12/02/nestle-sube-53-pesos-kilo-cafe-caficultores-chiapas
 - Crónica (café, precios justos): https://www.cronica.com.mx/nacional/2026/11/27/gobierno-federal-exige-a-nestle-precios-justos-para-caficultores-de-chiapas/
 - Cenicafé (ciclo del café): https://www.cenicafe.org/es/documents/LibroSistemasProduccionCapitulo2.pdf
+
+## 8. ¿Hay extorsión en la bolsa y en los negocios de la ciudad? (pregunta de Roque)
+- **La extorsión es delito en todos lados.** Desde el 28 nov 2025 hay una Ley General contra la Extorsión (DOF), con penas de 15 a 25 años de cárcel y hasta 42 con agravantes. Confirmar las penas en el texto oficial antes de ponerlas en pantalla.
+- **También se extorsiona a los negocios de la ciudad:** según la ENVE 2026 (INEGI), la extorsión es el delito número 1 contra empresas, con 1,467 casos por cada 10,000 negocios en 2025, y el comercio es el sector más golpeado. Así que NO decir "en la ciudad no hay extorsión".
+- **Bolsa:** la ley no pone un tope a las comisiones, pero las casas de bolsa necesitan permiso de la CNBV y **deben decirle al cliente por escrito cuánto cobran**. Si te cobran de más, hay a quién quejarse (CONDUSEF).
+- **La diferencia real (ángulo para el video):**
+  - **Comisión:** está por escrito, alguien la vigila y, si hay abuso, te puedes quejar.
+  - **Cuota:** nadie la firma, nadie la vigila, no tiene límite y quejarse cuesta caro.
+  - El dinero en la bolsa se mueve con un clic. **La huerta no se puede mover:** está ahí, a la vista, y se cobra por kilo cosechado.
+- Fuentes: Expansión Política (ley aprobada); Diputados, texto de la ley: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpisdme.htm ; CNBV, casas de bolsa: https://www.cnbv.gob.mx/SECTORES-SUPERVISADOS/BURS%C3%81TIL/Preguntas-Frecuentes/Paginas/Casas-de-Bolsa.aspx ; Expansión Política (ENVE): https://politica.expansion.mx/mexico/2026/11/10/una-de-cada-cuatro-empresas-victima-delincuencia-mexico-2025
