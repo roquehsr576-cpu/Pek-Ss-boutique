@@ -20,3 +20,11 @@
 
 ### Pregunta abierta posible para el cierre
 "¿Qué le pedirías tú a quien te representa para que de verdad voltee a ver al campo?"
+
+### Lo que se verificó (3 dic 2026)
+- **Cargo:** diputada federal de Morena (no senadora).
+- **Lo comprobable sobre el campo:** a fines de noviembre de 2026 abrió una línea de WhatsApp para vender café tostado de productores de Chiapas a 400 pesos el kilo. Fue una venta única: pedidos hasta el 3 de diciembre y entrega el 6 de diciembre en CDMX. Lo hizo durante el conflicto de esos productores con la empresa que les compra: dicen recibir 43 pesos por kilo y ella pide que les paguen 60. Lo reportaron Infobae, Sipse, El Buen Tono y Cuarto Poder. Las negociaciones seguían sin acuerdo.
+- **Lo que NO se pudo confirmar:** cuánto de los 400 pesos le llega al productor, ni quién maneja las ventas (algunas notas mencionan una empresa de IA llamada "Dopamina"). No apareció ninguna iniciativa de ley suya para el campo.
+- **Otras iniciativas suyas en 2026:** violencia contra mujeres (Gaceta, 8 abr), servicio al cliente humano en apps (mayo) y un proyecto para mipymes.
+- **Polémicas en 2026:** un audio donde insulta a comunidades mayas de Chiapas (ella dijo que su trato fue "inaceptable"), un choque con un periodista y su declaración de que en Morena hay corrupción.
+- **Conclusión:** la acción con el café es real y verificable, pero puntual, y no cambia el precio que reciben todos los productores. No basta para un video de "esta es la que sí representa al pueblo". Ángulo recomendado: **"¿Ayuda real o propaganda? Cómo distinguirla"**. Usar el caso del café como ejemplo, sin elogiar ni atacar, y enseñar a revisar: ¿cambia una ley o un precio para todos?, ¿cuánto le llega al productor?, ¿se repite o fue solo una vez?
