@@ -16,5 +16,7 @@ Y no es poca cosa: Veracruz produce más de la mitad de la naranja de México. L
 Los productores dicen que necesitan al menos cinco pesos por kilo para que salga. Algunos ya platican dejar de entregar fruta para presionar.
 Porque una huerta no se cuida sola: tarda años en dar, y cada temporada hay que pagarla antes de cosechar.
 El precio lo decide el mercado del mundo… pero el trabajo lo pone el que siembra.
+[warmly] Así que la próxima vez que te tomes un jugo natural… de naranja con zanahoria, o de naranja con papaya… acuérdate de quien la cosechó. De ese productor que no se dio por vencido, aunque esta temporada le pagaron casi nada.
+No todas las temporadas son iguales… pero reconocer su trabajo es en todo tiempo.
 Sin campo no hay comida.
-[warmly] La próxima vez que compres naranja… ¿cuánto crees que le llegó al que la cosechó?
+Y tú… ¿cómo te tomas tu jugo: de pura naranja, con zanahoria o con papaya?
