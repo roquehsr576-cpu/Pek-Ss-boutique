@@ -49,6 +49,7 @@ Descargar en una carpeta `fonts/` desde `https://raw.githubusercontent.com/googl
 
 ## Reglas acordadas para los próximos videos
 
+- **Moneda siempre explícita: pesos mexicanos.** En guiones, tarjetas, textos y fuentes, escribir "pesos mexicanos" o "MXN" (por ejemplo, "1.50 pesos mexicanos el kilo" o "$1,500 MXN por tonelada"). Nunca dejar solo "$", porque en otros países se lee como dólares.
 - **Solo contenido de enseñanza, hecho para compartirse.** Sin logo, sin nombre de la marca, sin "nuestro café",
   sin mencionar venta, envíos, WhatsApp ni precios, y sin promesas. El perfil de la página ya dice quién lo publica.
 - **Gancho visible desde el primer cuadro** (sin fundido), algo cambia cada 2–3 s, 30–40 s en total.

@@ -45,7 +45,8 @@
 **Material:** fotos y videos de `herramientas_video/material_real/mercado_madrugada_2026-12-03/`. Ideal: grabar la voz del marchante (con su permiso, sin cara y sin nombre) o que Roque cuente la plática a cámara.
 **Pendiente:** confirmar cuánto cuesta hoy la caja en la central de Oaxaca y cuánto paga el revendedor en el invernadero.
 
-## 3. Naranja de Veracruz a 1.50 pesos el kilo (verificado el 3 dic 2026)
+## 3. Naranja de Veracruz a 1.50 pesos mexicanos el kilo
+> Todas las cifras de esta sección están en **pesos mexicanos (MXN)**. (verificado el 3 dic 2026)
 Circula una nota viral. Esto es lo que dicen las fuentes:
 - ✅ **1,500 pesos la tonelada (1.50 el kilo)** por naranja para jugo en Martínez de la Torre. Fue el precio de referencia del 24 nov 2026; días antes osciló entre 1,500 y 1,700. (Excélsior; síntesis Proccyt, 1 dic 2026)
 - ✅ **~1,000 al corte y ~300 al flete y combustible**, así que quedan unos 200 pesos por tonelada antes de fertilizar, fumigar y limpiar la huerta. Son cifras que dan los productores. (Proccyt / Excélsior)
