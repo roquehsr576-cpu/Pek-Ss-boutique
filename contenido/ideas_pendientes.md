@@ -44,3 +44,14 @@
 
 **Material:** fotos y videos de `herramientas_video/material_real/mercado_madrugada_2026-12-03/`. Ideal: grabar la voz del marchante (con su permiso, sin cara y sin nombre) o que Roque cuente la plática a cámara.
 **Pendiente:** confirmar cuánto cuesta hoy la caja en la central de Oaxaca y cuánto paga el revendedor en el invernadero.
+
+## 3. Naranja de Veracruz a 1.50 pesos el kilo (verificado el 3 dic 2026)
+Circula una nota viral. Esto es lo que dicen las fuentes:
+- ✅ **1,500 pesos la tonelada (1.50 el kilo)** por naranja para jugo en Martínez de la Torre. Fue el precio de referencia del 24 nov 2026; días antes osciló entre 1,500 y 1,700. (Excélsior; síntesis Proccyt, 1 dic 2026)
+- ✅ **~1,000 al corte y ~300 al flete y combustible**, así que quedan unos 200 pesos por tonelada antes de fertilizar, fumigar y limpiar la huerta. Son cifras que dan los productores. (Proccyt / Excélsior)
+- ⚠️ **"Necesitan 5 pesos el kilo":** lo dijeron citricultores de **Álamo** en octubre, no de Martínez.
+- ⚠️ **"Al consumidor se vende entre 7 y 10 pesos":** es lo que dicen los productores. Según **Profeco (17–20 nov 2026)**, el promedio nacional fue de **24.47 pesos el kilo para naranja de jugo** y **31.41 para Valencia**, con rangos de 15 a 40. **La diferencia real es más grande que la que dice la nota.**
+- ✅ **2.57 millones de toneladas en 2024:** Veracruz produjo 2,575,414 t, el 53.3 % del país (Milenio con datos oficiales; un artículo de la UAEH con datos del SIAP da 2.51 millones). El municipio número 1 es Álamo Temapache, no Martínez.
+- ⚠️ **"Considerando suspender entregas":** es una idea que circula entre productores. No hay acuerdo ni fecha confirmados.
+- Contexto: en 2025, la tonelada en Álamo andaba entre **5,000 y 6,000 pesos** (funcionario de Sader). La caída es fuerte aunque la producción bajó por el dragón amarillo.
+- Ángulo posible: **"El jitomate a 700 la caja… y la naranja a 1.50 el kilo."** En los dos casos, quien siembra casi nunca decide el precio.
