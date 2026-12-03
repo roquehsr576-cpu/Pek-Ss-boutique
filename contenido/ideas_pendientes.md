@@ -56,3 +56,24 @@ Circula una nota viral. Esto es lo que dicen las fuentes:
 - ⚠️ **"Considerando suspender entregas":** es una idea que circula entre productores. No hay acuerdo ni fecha confirmados.
 - Contexto: en 2025, la tonelada en Álamo andaba entre **5,000 y 6,000 pesos** (funcionario de Sader). La caída es fuerte aunque la producción bajó por el dragón amarillo.
 - Ángulo posible: **"El jitomate a 700 la caja… y la naranja a 1.50 el kilo."** En los dos casos, quien siembra casi nunca decide el precio.
+
+## 4. "¿Por qué la bolsa se recupera y el campo no?" (idea del 3 dic 2026)
+**Idea de Roque:** comparar al campo con otros sectores (inversionistas, bienes raíces, casas de cambio, acciones). Esos se recuperan rápido. El campo es el más golpeado, lo sangran y casi nunca se recupera: el café, la naranja, la extorsión al aguacate y al limón, el robo a transportistas. Además la tierra se degrada. "La tierra es para quien la trabaja"… pero al que la trabaja lo mueven el mercado, las leyes y la oferta y la demanda.
+
+**Ángulo recomendado:** no "el campo es el más golpeado" (difícil de probar), sino **por qué tarda más en levantarse**:
+1. El inversionista puede esperar o vender. La naranja no espera: se pudre.
+2. El productor no pone su precio (lo decide el mercado, como el jugo en el mundo).
+3. Una huerta de naranja o un cafetal tarda años en producir; una acción se compra en un segundo.
+4. Casi no tiene seguro ni crédito barato.
+5. A eso se suman la extorsión, el robo de carga y el clima.
+6. Y la tierra se cansa: si se sigue así, llega la cuenta.
+
+**Por verificar antes del guion (datos con fuente, todo en MXN):**
+- Cuánto se recuperó la Bolsa Mexicana tras su última caída grande, contra la recuperación del precio del café y de la naranja.
+- Extorsión al limón y al aguacate en Michoacán: lo que reportan fuentes oficiales y periodísticas, sin nombrar grupos.
+- Robo a transporte de carga: cifras oficiales recientes.
+- Degradación de suelos en México: dato de SEMARNAT o de INEGI.
+- Cuántos productores tienen seguro agrícola o crédito.
+
+**Cuidados:** sin imágenes de violencia; la extorsión, en datos y no en escenas. "La tierra es para quien la trabaja" es una frase histórica que se puede usar sin hacer propaganda.
+**Pregunta abierta:** "¿Qué negocio aguanta un año entero de pérdidas… y vuelve a sembrar?"
