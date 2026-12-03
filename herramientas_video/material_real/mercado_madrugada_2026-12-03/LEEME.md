@@ -9,3 +9,5 @@
 - 04_recorrido_auto_bodegas.mp4 (68 s): recorrido bajo los techos de las naves. Lo más útil está entre los 9 y 15 s, con la montaña de sandías. Después vienen camiones y puestos. El parabrisas está sucio y el tablero ocupa la mitad de abajo: hay que recortar a la mitad de arriba.
 - 05_recorrido_auto_pinatas_puestos.mp4 (25 s): **0–6 s es la mejor toma**, con piñatas colgando, puestos de jitomate y verdura y gente caminando de espaldas. Desde los 6 s se ven el tablero y los puestos de verdura borrosos.
 - WhatsApp comprime los videos a 464x832, así que al agrandarlos a 1080 se ven suaves. Sirven como tomas cortas de 2 a 3 s.
+- 06_a_pie_cajas_jitomate_pepino.mp4 (18 s): **la mejor toma**, grabada a pie, sin tablero. Muestra cajas de jitomate rojo, jitomate de colores, aguacate, pepino y, al final, el pasillo con diableros.
+- 07_recorrido_auto_camiones_bodegas.mp4 (56 s): desde el carro. Lo más útil está entre los 4 y 9 s (camión y cajas verdes) y entre los 34 y 39 s (lámparas y puestos).
