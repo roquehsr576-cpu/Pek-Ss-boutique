@@ -77,3 +77,16 @@ Circula una nota viral. Esto es lo que dicen las fuentes:
 
 **Cuidados:** sin imágenes de violencia; la extorsión, en datos y no en escenas. "La tierra es para quien la trabaja" es una frase histórica que se puede usar sin hacer propaganda.
 **Pregunta abierta:** "¿Qué negocio aguanta un año entero de pérdidas… y vuelve a sembrar?"
+
+## 5. El nopal "por las nubes" (idea del 5 dic 2026)
+**Qué dicen las fuentes:**
+- A inicios de diciembre de 2026, en la Central de Abasto, el **costal de 50 kg de nopal grande pasó de 70 a 250 MXN (+257 %)** (El Financiero, 2 dic 2026). Eso es **5 MXN por kilo** al mayoreo.
+- En supermercados se reportó hasta **65 MXN/kg** (Cadena Política, oct 2026). En Pachuca, 4 MXN por pieza (El Sol de Hidalgo).
+- **Causa principal: el frío, no tanto la lluvia.** Con temperaturas bajas el nopal brota más lento y hay menos producción. De octubre a enero el precio casi se triplica cada año. La lluvia solo la menciona un vendedor (El Gráfico). Las lluvias de temporada, al contrario, traen abundancia y bajan el precio.
+- Milpa Alta abastece cerca del **70 %** del nopal de la CDMX, así que las heladas de ahí mueven el precio. En 2018 las heladas secaron casi toda la producción y la caja pasó de 200 a 600.
+- **No falta nopal en el país:** en 2025 se produjeron 789,690 toneladas.
+
+**Ángulo recomendado (sin burlarse de nadie):** "El precio del campo es una montaña rusa." Lo que decide el precio es el clima y el mercado, no el trabajo. El nopal sube porque hay **menos** nopal: el productor vende más caro, pero vende **menos**. Pregunta clave: si el nopal está por las nubes, ¿cuánto le llega al productor? (Mayoreo, 5 MXN/kg; tienda, hasta 65.)
+**Opcional:** cerrar recordando que hoy le toca al nopal y mañana a la naranja, y que el productor aguanta los dos lados.
+**Falta:** el precio de hoy del nopal en el mercado de Oaxaca (foto de la báscula o del letrero) y, si se puede, un audio de algún nopalero.
+**Fuentes:** El Financiero https://www.elfinanciero.com.mx/economia/2026/12/02/por-las-nubes-jitomate-arranca-diciembre-con-fuerte-aumento-el-kilo-llega-hasta-70-pesos/ · Cadena Política https://cadenapolitica.com/2026/10/24/por-que-el-nopal-se-esta-encareciendo-drasticamente-en-los-supermercados-de-mexico/ · Blog Agricultura https://blogagricultura.com/el-precio-del-nopal-sube-ante-una-menor-oferta-estacional/ · El Gráfico https://www.elgrafico.mx/al-dia/2026/12/05/la-despensa-se-pone-por-las-nubes-familias-gastan-hasta-1500-y-aun-asi-deben-limitar-sus-compras/ · Milenio (heladas Milpa Alta) https://www.milenio.com/estados/heladas-acaban-con-nopaleras-de-milpa-alta
